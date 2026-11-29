@@ -1,94 +1,10 @@
 {
-  "fetched_at": "2026-11-28 20:11",
+  "fetched_at": "2026-11-29 20:16",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 25,
+  "total": 21,
   "events": [
-    {
-      "id": "648848",
-      "title": "【8,000ポイント争奪】晴れる屋パウパー杯[決勝SEあり]",
-      "date": "2026-11-28",
-      "time": "12:00",
-      "weekday": "土",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [
-        "決勝SEあり"
-      ],
-      "url": "https://www.hareruyamtg.com/ja/events/648848/detail",
-      "shop": "宇都宮",
-      "shop_key": "utsunomiya",
-      "shop_id": 14,
-      "fee": 1000
-    },
-    {
-      "id": "652018",
-      "title": "10,000ポイント争奪！晴れ水戸パウパー杯[決勝SE有り]",
-      "date": "2026-11-28",
-      "time": "12:00",
-      "weekday": "土",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [
-        "決勝SE有り"
-      ],
-      "url": "https://www.hareruyamtg.com/ja/events/652018/detail",
-      "shop": "水戸",
-      "shop_key": "mito",
-      "shop_id": 22,
-      "fee": 1000
-    },
-    {
-      "id": "647930",
-      "title": "12,000ポイント争奪パウパー杯",
-      "date": "2026-11-28",
-      "time": "12:00",
-      "weekday": "土",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [],
-      "url": "https://www.hareruyamtg.com/ja/events/647930/detail",
-      "shop": "横浜",
-      "shop_key": "yokohama",
-      "shop_id": 10,
-      "fee": 1500
-    },
-    {
-      "id": "649037",
-      "title": "パウパー東海王決定戦トライアル",
-      "date": "2026-11-28",
-      "time": "12:00",
-      "weekday": "土",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [],
-      "url": "https://www.hareruyamtg.com/ja/events/649037/detail",
-      "shop": "大須",
-      "shop_key": "osu",
-      "shop_id": 18,
-      "fee": 1000
-    },
-    {
-      "id": "644198",
-      "title": "関帝前哨戦パウパー",
-      "date": "2026-11-28",
-      "time": "14:00",
-      "weekday": "土",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [],
-      "url": "https://www.hareruyamtg.com/ja/events/644198/detail",
-      "shop": "TC大阪",
-      "shop_key": "tc_osaka",
-      "shop_id": 5,
-      "fee": 1000
-    },
     {
       "id": "662563",
       "title": "パウパー東海王決定戦 [予約可]",
@@ -430,6 +346,24 @@
       "shop": "秋葉原",
       "shop_key": "akihabara",
       "shop_id": 8,
+      "fee": 1000
+    },
+    {
+      "id": "673239",
+      "title": "パウパー神挑戦者決定戦トライアル[スイス+決勝SE]",
+      "date": "2027-01-17",
+      "time": "13:00",
+      "weekday": "日",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [
+        "スイス+決勝SE"
+      ],
+      "url": "https://www.hareruyamtg.com/ja/events/673239/detail",
+      "shop": "大宮",
+      "shop_key": "omiya",
+      "shop_id": 13,
       "fee": 1000
     }
   ]
