@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-11-30 21:42",
+  "fetched_at": "2026-12-02 05:11",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 21,
+  "total": 22,
   "events": [
     {
       "id": "662563",
@@ -343,6 +343,24 @@
         "決勝SEあり"
       ],
       "url": "https://www.hareruyamtg.com/ja/events/663769/detail",
+      "shop": "秋葉原",
+      "shop_key": "akihabara",
+      "shop_id": 8,
+      "fee": 1000
+    },
+    {
+      "id": "673273",
+      "title": "１万円福袋争奪パウパー杯[5回戦スイス有]",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "weekday": "日",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [
+        "5回戦スイス有"
+      ],
+      "url": "https://www.hareruyamtg.com/ja/events/673273/detail",
       "shop": "秋葉原",
       "shop_key": "akihabara",
       "shop_id": 8,

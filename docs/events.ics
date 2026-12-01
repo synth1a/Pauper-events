@@ -185,6 +185,15 @@ URL:https://www.hareruyamtg.com/ja/events/663769/detail
 DESCRIPTION:フォーマット: pauper\nタグ: 決勝SEあり
 END:VEVENT
 BEGIN:VEVENT
+UID:hareruya-673273@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20270103T130000
+DTEND;TZID=Asia/Tokyo:20270103T150000
+SUMMARY:１万円福袋争奪パウパー杯[5回戦スイス有]
+LOCATION:秋葉原
+URL:https://www.hareruyamtg.com/ja/events/673273/detail
+DESCRIPTION:フォーマット: pauper\nタグ: 5回戦スイス有
+END:VEVENT
+BEGIN:VEVENT
 UID:hareruya-673239@hareruyamtg.com
 DTSTART;TZID=Asia/Tokyo:20270117T130000
 DTEND;TZID=Asia/Tokyo:20270117T150000
