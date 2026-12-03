@@ -50,12 +50,12 @@ URL:https://www.hareruyamtg.com/ja/events/666392/detail
 DESCRIPTION:フォーマット: pauper\nタグ: 決勝SE
 END:VEVENT
 BEGIN:VEVENT
-UID:hareruya-662605@hareruyamtg.com
+UID:hareruya-673595@hareruyamtg.com
 DTSTART;TZID=Asia/Tokyo:20261205T150000
 DTEND;TZID=Asia/Tokyo:20261205T170000
-SUMMARY:豪華!!シングルカード争奪パウパー
+SUMMARY:豪華！【日本画】儚い存在2種争奪パウパー
 LOCATION:大須
-URL:https://www.hareruyamtg.com/ja/events/662605/detail
+URL:https://www.hareruyamtg.com/ja/events/673595/detail
 DESCRIPTION:フォーマット: pauper
 END:VEVENT
 BEGIN:VEVENT
@@ -167,6 +167,15 @@ URL:https://www.hareruyamtg.com/ja/events/663766/detail
 DESCRIPTION:フォーマット: pauper\nタグ: 決勝SEあり
 END:VEVENT
 BEGIN:VEVENT
+UID:hareruya-659357@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20261229T110000
+DTEND;TZID=Asia/Tokyo:20261229T130000
+SUMMARY:年末感謝祭《否定の力》争奪パウパー
+LOCATION:TC大阪
+URL:https://www.hareruyamtg.com/ja/events/659357/detail
+DESCRIPTION:フォーマット: pauper
+END:VEVENT
+BEGIN:VEVENT
 UID:hareruya-657385@hareruyamtg.com
 DTSTART;TZID=Asia/Tokyo:20261229T130000
 DTEND;TZID=Asia/Tokyo:20261229T150000
@@ -188,10 +197,10 @@ BEGIN:VEVENT
 UID:hareruya-673273@hareruyamtg.com
 DTSTART;TZID=Asia/Tokyo:20270103T130000
 DTEND;TZID=Asia/Tokyo:20270103T150000
-SUMMARY:１万円福袋争奪パウパー杯[5回戦スイス有]
+SUMMARY:１万円福袋争奪パウパー杯[決勝SEあり]
 LOCATION:秋葉原
 URL:https://www.hareruyamtg.com/ja/events/673273/detail
-DESCRIPTION:フォーマット: pauper\nタグ: 5回戦スイス有
+DESCRIPTION:フォーマット: pauper\nタグ: 決勝SEあり
 END:VEVENT
 BEGIN:VEVENT
 UID:hareruya-673239@hareruyamtg.com

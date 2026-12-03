@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-02 05:11",
+  "fetched_at": "2026-12-03 10:22",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 22,
+  "total": 23,
   "events": [
     {
       "id": "662563",
@@ -95,8 +95,8 @@
       "fee": 1000
     },
     {
-      "id": "662605",
-      "title": "豪華!!シングルカード争奪パウパー",
+      "id": "673595",
+      "title": "豪華！【日本画】儚い存在2種争奪パウパー",
       "date": "2026-12-05",
       "time": "15:00",
       "weekday": "土",
@@ -104,7 +104,7 @@
         "pauper"
       ],
       "tags": [],
-      "url": "https://www.hareruyamtg.com/ja/events/662605/detail",
+      "url": "https://www.hareruyamtg.com/ja/events/673595/detail",
       "shop": "大須",
       "shop_key": "osu",
       "shop_id": 18,
@@ -315,6 +315,22 @@
       "fee": 1000
     },
     {
+      "id": "659357",
+      "title": "年末感謝祭《否定の力》争奪パウパー",
+      "date": "2026-12-29",
+      "time": "11:00",
+      "weekday": "火",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/659357/detail",
+      "shop": "TC大阪",
+      "shop_key": "tc_osaka",
+      "shop_id": 5,
+      "fee": 1000
+    },
+    {
       "id": "657385",
       "title": "10,000 Hareruya Points 争奪パウパー杯",
       "date": "2026-12-29",
@@ -350,7 +366,7 @@
     },
     {
       "id": "673273",
-      "title": "１万円福袋争奪パウパー杯[5回戦スイス有]",
+      "title": "１万円福袋争奪パウパー杯[決勝SEあり]",
       "date": "2027-01-03",
       "time": "13:00",
       "weekday": "日",
@@ -358,7 +374,7 @@
         "pauper"
       ],
       "tags": [
-        "5回戦スイス有"
+        "決勝SEあり"
       ],
       "url": "https://www.hareruyamtg.com/ja/events/673273/detail",
       "shop": "秋葉原",
