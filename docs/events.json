@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-04 12:45",
+  "fetched_at": "2026-12-05 20:22",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 24,
+  "total": 28,
   "events": [
     {
       "id": "662563",
@@ -401,6 +401,42 @@
       "fee": 1000
     },
     {
+      "id": "674617",
+      "title": "【8,000ポイント争奪】晴れる屋パウパー杯[決勝SEあり]",
+      "date": "2027-01-10",
+      "time": "12:00",
+      "weekday": "日",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [
+        "決勝SEあり"
+      ],
+      "url": "https://www.hareruyamtg.com/ja/events/674617/detail",
+      "shop": "宇都宮",
+      "shop_key": "utsunomiya",
+      "shop_id": 14,
+      "fee": 1000
+    },
+    {
+      "id": "674618",
+      "title": "パウパー雷神前哨戦 晴れる屋パウパー杯[決勝SEあり]",
+      "date": "2027-01-17",
+      "time": "12:00",
+      "weekday": "日",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [
+        "決勝SEあり"
+      ],
+      "url": "https://www.hareruyamtg.com/ja/events/674618/detail",
+      "shop": "宇都宮",
+      "shop_key": "utsunomiya",
+      "shop_id": 14,
+      "fee": 1000
+    },
+    {
       "id": "673239",
       "title": "パウパー神挑戦者決定戦トライアル[スイス+決勝SE]",
       "date": "2027-01-17",
@@ -417,6 +453,38 @@
       "shop_key": "omiya",
       "shop_id": 13,
       "fee": 1000
+    },
+    {
+      "id": "674626",
+      "title": "拾弐代目パウパー『雷神』決定戦",
+      "date": "2027-01-23",
+      "time": "12:00",
+      "weekday": "土",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/674626/detail",
+      "shop": "宇都宮",
+      "shop_key": "utsunomiya",
+      "shop_id": 14,
+      "fee": 2000
+    },
+    {
+      "id": "674629",
+      "title": "『ノークティス：深淵の水府』BOX争奪パウパー",
+      "date": "2027-01-31",
+      "time": "12:00",
+      "weekday": "日",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/674629/detail",
+      "shop": "宇都宮",
+      "shop_key": "utsunomiya",
+      "shop_id": 14,
+      "fee": 2000
     }
   ]
 }

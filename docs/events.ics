@@ -212,6 +212,24 @@ URL:https://www.hareruyamtg.com/ja/events/673273/detail
 DESCRIPTION:フォーマット: pauper\nタグ: 決勝SEあり
 END:VEVENT
 BEGIN:VEVENT
+UID:hareruya-674617@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20270110T120000
+DTEND;TZID=Asia/Tokyo:20270110T140000
+SUMMARY:【8\,000ポイント争奪】晴れる屋パウパー杯[決勝SEあり]
+LOCATION:宇都宮
+URL:https://www.hareruyamtg.com/ja/events/674617/detail
+DESCRIPTION:フォーマット: pauper\nタグ: 決勝SEあり
+END:VEVENT
+BEGIN:VEVENT
+UID:hareruya-674618@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20270117T120000
+DTEND;TZID=Asia/Tokyo:20270117T140000
+SUMMARY:パウパー雷神前哨戦 晴れる屋パウパー杯[決勝SEあり]
+LOCATION:宇都宮
+URL:https://www.hareruyamtg.com/ja/events/674618/detail
+DESCRIPTION:フォーマット: pauper\nタグ: 決勝SEあり
+END:VEVENT
+BEGIN:VEVENT
 UID:hareruya-673239@hareruyamtg.com
 DTSTART;TZID=Asia/Tokyo:20270117T130000
 DTEND;TZID=Asia/Tokyo:20270117T150000
@@ -219,5 +237,23 @@ SUMMARY:パウパー神挑戦者決定戦トライアル[スイス+決勝SE]
 LOCATION:大宮
 URL:https://www.hareruyamtg.com/ja/events/673239/detail
 DESCRIPTION:フォーマット: pauper\nタグ: スイス+決勝SE
+END:VEVENT
+BEGIN:VEVENT
+UID:hareruya-674626@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20270123T120000
+DTEND;TZID=Asia/Tokyo:20270123T140000
+SUMMARY:拾弐代目パウパー『雷神』決定戦
+LOCATION:宇都宮
+URL:https://www.hareruyamtg.com/ja/events/674626/detail
+DESCRIPTION:フォーマット: pauper
+END:VEVENT
+BEGIN:VEVENT
+UID:hareruya-674629@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20270131T120000
+DTEND;TZID=Asia/Tokyo:20270131T140000
+SUMMARY:『ノークティス：深淵の水府』BOX争奪パウパー
+LOCATION:宇都宮
+URL:https://www.hareruyamtg.com/ja/events/674629/detail
+DESCRIPTION:フォーマット: pauper
 END:VEVENT
 END:VCALENDAR
