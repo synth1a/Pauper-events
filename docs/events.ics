@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:晴れる屋イベント
 BEGIN:VEVENT
-UID:hareruya-666235@hareruyamtg.com
-DTSTART;TZID=Asia/Tokyo:20261206T130000
-DTEND;TZID=Asia/Tokyo:20261206T150000
-SUMMARY:8\,000ポイント争奪パウパー
-LOCATION:三宮
-URL:https://www.hareruyamtg.com/ja/events/666235/detail
-DESCRIPTION:フォーマット: pauper
-END:VEVENT
-BEGIN:VEVENT
 UID:hareruya-662069@hareruyamtg.com
 DTSTART;TZID=Asia/Tokyo:20261212T120000
 DTEND;TZID=Asia/Tokyo:20261212T140000
@@ -191,6 +182,15 @@ DTEND;TZID=Asia/Tokyo:20270123T140000
 SUMMARY:拾弐代目パウパー『雷神』決定戦
 LOCATION:宇都宮
 URL:https://www.hareruyamtg.com/ja/events/674626/detail
+DESCRIPTION:フォーマット: pauper
+END:VEVENT
+BEGIN:VEVENT
+UID:hareruya-675156@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20270124T130000
+DTEND;TZID=Asia/Tokyo:20270124T150000
+SUMMARY:10\,000ポイント争奪パウパー杯
+LOCATION:吉祥寺
+URL:https://www.hareruyamtg.com/ja/events/675156/detail
 DESCRIPTION:フォーマット: pauper
 END:VEVENT
 BEGIN:VEVENT
