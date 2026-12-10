@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-10 00:46",
+  "fetched_at": "2026-12-11 02:31",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 22,
+  "total": 24,
   "events": [
     {
       "id": "662069",
@@ -280,6 +280,22 @@
       "fee": 1000
     },
     {
+      "id": "680120",
+      "title": "お年玉オリパ争奪パウパー",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "weekday": "日",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/680120/detail",
+      "shop": "大須",
+      "shop_key": "osu",
+      "shop_id": 18,
+      "fee": 1000
+    },
+    {
       "id": "674617",
       "title": "【8,000ポイント争奪】晴れる屋パウパー杯[決勝SEあり]",
       "date": "2027-01-10",
@@ -295,6 +311,22 @@
       "shop": "宇都宮",
       "shop_key": "utsunomiya",
       "shop_id": 14,
+      "fee": 1000
+    },
+    {
+      "id": "679271",
+      "title": "争奪パウパー",
+      "date": "2027-01-10",
+      "time": "13:00",
+      "weekday": "日",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/679271/detail",
+      "shop": "郡山",
+      "shop_key": "koriyama",
+      "shop_id": 16,
       "fee": 1000
     },
     {

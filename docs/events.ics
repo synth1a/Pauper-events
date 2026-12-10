@@ -149,6 +149,15 @@ URL:https://www.hareruyamtg.com/ja/events/673273/detail
 DESCRIPTION:フォーマット: pauper\nタグ: 決勝SEあり
 END:VEVENT
 BEGIN:VEVENT
+UID:hareruya-680120@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20270103T130000
+DTEND;TZID=Asia/Tokyo:20270103T150000
+SUMMARY:お年玉オリパ争奪パウパー
+LOCATION:大須
+URL:https://www.hareruyamtg.com/ja/events/680120/detail
+DESCRIPTION:フォーマット: pauper
+END:VEVENT
+BEGIN:VEVENT
 UID:hareruya-674617@hareruyamtg.com
 DTSTART;TZID=Asia/Tokyo:20270110T120000
 DTEND;TZID=Asia/Tokyo:20270110T140000
@@ -156,6 +165,15 @@ SUMMARY:【8\,000ポイント争奪】晴れる屋パウパー杯[決勝SEあり
 LOCATION:宇都宮
 URL:https://www.hareruyamtg.com/ja/events/674617/detail
 DESCRIPTION:フォーマット: pauper\nタグ: 決勝SEあり
+END:VEVENT
+BEGIN:VEVENT
+UID:hareruya-679271@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20270110T130000
+DTEND;TZID=Asia/Tokyo:20270110T150000
+SUMMARY:争奪パウパー
+LOCATION:郡山
+URL:https://www.hareruyamtg.com/ja/events/679271/detail
+DESCRIPTION:フォーマット: pauper
 END:VEVENT
 BEGIN:VEVENT
 UID:hareruya-674618@hareruyamtg.com
