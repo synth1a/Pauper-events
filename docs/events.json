@@ -1,60 +1,10 @@
 {
-  "fetched_at": "2026-12-13 02:33",
+  "fetched_at": "2026-12-14 01:53",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 25,
+  "total": 23,
   "events": [
-    {
-      "id": "658692",
-      "title": "パウパー虎王決定戦",
-      "date": "2026-12-13",
-      "time": "12:00",
-      "weekday": "日",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [],
-      "url": "https://www.hareruyamtg.com/ja/events/658692/detail",
-      "shop": "郡山",
-      "shop_key": "koriyama",
-      "shop_id": 16,
-      "fee": 2000
-    },
-    {
-      "id": "667807",
-      "title": "【8,000ポイント争奪】晴れる屋パウパー杯[決勝SEあり]",
-      "date": "2026-12-13",
-      "time": "12:00",
-      "weekday": "日",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [
-        "決勝SEあり"
-      ],
-      "url": "https://www.hareruyamtg.com/ja/events/667807/detail",
-      "shop": "宇都宮",
-      "shop_key": "utsunomiya",
-      "shop_id": 14,
-      "fee": 1000
-    },
-    {
-      "id": "660141",
-      "title": "10,000ポイント争奪パウパー杯",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "weekday": "日",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [],
-      "url": "https://www.hareruyamtg.com/ja/events/660141/detail",
-      "shop": "吉祥寺",
-      "shop_key": "kichijoji",
-      "shop_id": 17,
-      "fee": 1000
-    },
     {
       "id": "654531",
       "title": "パウパー神挑戦者決定戦トライアル[スイス+決勝SE]",
@@ -311,6 +261,22 @@
       "shop": "宇都宮",
       "shop_key": "utsunomiya",
       "shop_id": 14,
+      "fee": 1000
+    },
+    {
+      "id": "681448",
+      "title": "パウパー神挑戦者決定戦トライアル",
+      "date": "2027-01-10",
+      "time": "12:00",
+      "weekday": "日",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/681448/detail",
+      "shop": "横浜",
+      "shop_key": "yokohama",
+      "shop_id": 10,
       "fee": 1000
     },
     {
