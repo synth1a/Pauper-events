@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-14 01:53",
+  "fetched_at": "2026-12-15 03:15",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 23,
+  "total": 24,
   "events": [
     {
       "id": "654531",
@@ -227,6 +227,22 @@
       "shop": "秋葉原",
       "shop_key": "akihabara",
       "shop_id": 8,
+      "fee": 1000
+    },
+    {
+      "id": "681969",
+      "title": "【福袋争奪】晴れる屋パウパー杯",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "weekday": "日",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/681969/detail",
+      "shop": "町田",
+      "shop_key": "machida",
+      "shop_id": 30,
       "fee": 1000
     },
     {
