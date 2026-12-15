@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 03:15",
+  "fetched_at": "2026-12-16 07:26",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
@@ -380,8 +380,8 @@
       "fee": 1000
     },
     {
-      "id": "675156",
-      "title": "10,000ポイント争奪パウパー杯",
+      "id": "682652",
+      "title": "パウパー神挑戦者決定戦トライアル",
       "date": "2027-01-24",
       "time": "13:00",
       "weekday": "日",
@@ -389,7 +389,7 @@
         "pauper"
       ],
       "tags": [],
-      "url": "https://www.hareruyamtg.com/ja/events/675156/detail",
+      "url": "https://www.hareruyamtg.com/ja/events/682652/detail",
       "shop": "吉祥寺",
       "shop_key": "kichijoji",
       "shop_id": 17,
