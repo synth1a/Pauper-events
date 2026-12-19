@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-18 18:00",
+  "fetched_at": "2026-12-19 17:48",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 24,
+  "total": 27,
   "events": [
     {
       "id": "654531",
@@ -262,6 +262,22 @@
       "fee": 1000
     },
     {
+      "id": "689038",
+      "title": "ポイント争奪パウパー",
+      "date": "2027-01-09",
+      "time": "13:00",
+      "weekday": "土",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/689038/detail",
+      "shop": "三宮",
+      "shop_key": "sannomiya",
+      "shop_id": 19,
+      "fee": 1000
+    },
+    {
       "id": "674617",
       "title": "【8,000ポイント争奪】晴れる屋パウパー杯[決勝SEあり]",
       "date": "2027-01-10",
@@ -380,6 +396,22 @@
       "fee": 1000
     },
     {
+      "id": "689527",
+      "title": "10,000 Hareruya Points 争奪パウパー杯",
+      "date": "2027-01-23",
+      "time": "13:00",
+      "weekday": "土",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/689527/detail",
+      "shop": "大宮",
+      "shop_key": "omiya",
+      "shop_id": 13,
+      "fee": 1000
+    },
+    {
       "id": "682652",
       "title": "パウパー神挑戦者決定戦トライアル",
       "date": "2027-01-24",
@@ -393,6 +425,22 @@
       "shop": "吉祥寺",
       "shop_key": "kichijoji",
       "shop_id": 17,
+      "fee": 1000
+    },
+    {
+      "id": "688965",
+      "title": "【SEあり】パウパーポイント争奪 in 日本橋",
+      "date": "2027-01-30",
+      "time": "14:00",
+      "weekday": "土",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/688965/detail",
+      "shop": "日本橋",
+      "shop_key": "nipponbashi",
+      "shop_id": 23,
       "fee": 1000
     },
     {
