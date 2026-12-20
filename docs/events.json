@@ -1,28 +1,10 @@
 {
-  "fetched_at": "2026-12-19 17:48",
+  "fetched_at": "2026-12-20 17:54",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 27,
+  "total": 26,
   "events": [
-    {
-      "id": "654531",
-      "title": "パウパー神挑戦者決定戦トライアル[スイス+決勝SE]",
-      "date": "2026-12-19",
-      "time": "13:00",
-      "weekday": "土",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [
-        "スイス+決勝SE"
-      ],
-      "url": "https://www.hareruyamtg.com/ja/events/654531/detail",
-      "shop": "大宮",
-      "shop_key": "omiya",
-      "shop_id": 13,
-      "fee": 1000
-    },
     {
       "id": "665575",
       "title": "【EN】【SP】《意志の力》争奪パウパー",
