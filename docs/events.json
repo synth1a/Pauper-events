@@ -1,26 +1,10 @@
 {
-  "fetched_at": "2026-12-20 17:54",
+  "fetched_at": "2026-12-21 18:55",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 26,
+  "total": 27,
   "events": [
-    {
-      "id": "665575",
-      "title": "【EN】【SP】《意志の力》争奪パウパー",
-      "date": "2026-12-20",
-      "time": "12:00",
-      "weekday": "日",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [],
-      "url": "https://www.hareruyamtg.com/ja/events/665575/detail",
-      "shop": "京都",
-      "shop_key": "kyoto",
-      "shop_id": 29,
-      "fee": 1000
-    },
     {
       "id": "662070",
       "title": "パウパー神挑戦者決定戦トライアル[スイス+決勝SE]",
@@ -260,6 +244,24 @@
       "fee": 1000
     },
     {
+      "id": "689911",
+      "title": "パウパー神挑戦者決定戦トライアル[スイス+決勝SE]",
+      "date": "2027-01-10",
+      "time": "12:00",
+      "weekday": "日",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [
+        "スイス+決勝SE"
+      ],
+      "url": "https://www.hareruyamtg.com/ja/events/689911/detail",
+      "shop": "TC東京",
+      "shop_key": "tc_tokyo",
+      "shop_id": 1,
+      "fee": 1000
+    },
+    {
       "id": "674617",
       "title": "【8,000ポイント争奪】晴れる屋パウパー杯[決勝SEあり]",
       "date": "2027-01-10",
@@ -307,6 +309,24 @@
       "shop": "郡山",
       "shop_key": "koriyama",
       "shop_id": 16,
+      "fee": 1000
+    },
+    {
+      "id": "689912",
+      "title": "パウパー神挑戦者決定戦トライアル[スイス+決勝SE]",
+      "date": "2027-01-16",
+      "time": "12:00",
+      "weekday": "土",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [
+        "スイス+決勝SE"
+      ],
+      "url": "https://www.hareruyamtg.com/ja/events/689912/detail",
+      "shop": "TC東京",
+      "shop_key": "tc_tokyo",
+      "shop_id": 1,
       "fee": 1000
     },
     {
