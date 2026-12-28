@@ -1,28 +1,10 @@
 {
-  "fetched_at": "2026-12-27 18:40",
+  "fetched_at": "2026-12-28 19:40",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 24,
+  "total": 26,
   "events": [
-    {
-      "id": "659528",
-      "title": "第15期パウパー神決定戦[予約可]",
-      "date": "2026-12-27",
-      "time": "10:00",
-      "weekday": "日",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [
-        "予約可"
-      ],
-      "url": "https://www.hareruyamtg.com/ja/events/659528/detail",
-      "shop": "TC東京",
-      "shop_key": "tc_tokyo",
-      "shop_id": 1,
-      "fee": 2000
-    },
     {
       "id": "663766",
       "title": "10,000ポイント争奪パウパー[決勝SEあり]",
@@ -410,6 +392,54 @@
       "shop_key": "utsunomiya",
       "shop_id": 14,
       "fee": 2000
+    },
+    {
+      "id": "693508",
+      "title": "10,000ポイント争奪パウパー杯",
+      "date": "2027-02-20",
+      "time": "13:00",
+      "weekday": "土",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/693508/detail",
+      "shop": "吉祥寺",
+      "shop_key": "kichijoji",
+      "shop_id": 17,
+      "fee": 1000
+    },
+    {
+      "id": "693509",
+      "title": "10,000ポイント争奪パウパー杯",
+      "date": "2027-02-21",
+      "time": "13:00",
+      "weekday": "日",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/693509/detail",
+      "shop": "吉祥寺",
+      "shop_key": "kichijoji",
+      "shop_id": 17,
+      "fee": 1000
+    },
+    {
+      "id": "694621",
+      "title": "関帝前哨戦パウパー",
+      "date": "2027-02-23",
+      "time": "14:00",
+      "weekday": "火",
+      "formats": [
+        "pauper"
+      ],
+      "tags": [],
+      "url": "https://www.hareruyamtg.com/ja/events/694621/detail",
+      "shop": "TC大阪",
+      "shop_key": "tc_osaka",
+      "shop_id": 5,
+      "fee": 1000
     }
   ]
 }

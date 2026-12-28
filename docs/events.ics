@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:晴れる屋イベント
 BEGIN:VEVENT
-UID:hareruya-659528@hareruyamtg.com
-DTSTART;TZID=Asia/Tokyo:20261227T100000
-DTEND;TZID=Asia/Tokyo:20261227T120000
-SUMMARY:第15期パウパー神決定戦[予約可]
-LOCATION:TC東京
-URL:https://www.hareruyamtg.com/ja/events/659528/detail
-DESCRIPTION:フォーマット: pauper\nタグ: 予約可
-END:VEVENT
-BEGIN:VEVENT
 UID:hareruya-663766@hareruyamtg.com
 DTSTART;TZID=Asia/Tokyo:20261228T130000
 DTEND;TZID=Asia/Tokyo:20261228T150000
@@ -218,6 +209,33 @@ DTEND;TZID=Asia/Tokyo:20270131T140000
 SUMMARY:『ノークティス：深淵の水府』BOX争奪パウパー
 LOCATION:宇都宮
 URL:https://www.hareruyamtg.com/ja/events/674629/detail
+DESCRIPTION:フォーマット: pauper
+END:VEVENT
+BEGIN:VEVENT
+UID:hareruya-693508@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20270220T130000
+DTEND;TZID=Asia/Tokyo:20270220T150000
+SUMMARY:10\,000ポイント争奪パウパー杯
+LOCATION:吉祥寺
+URL:https://www.hareruyamtg.com/ja/events/693508/detail
+DESCRIPTION:フォーマット: pauper
+END:VEVENT
+BEGIN:VEVENT
+UID:hareruya-693509@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20270221T130000
+DTEND;TZID=Asia/Tokyo:20270221T150000
+SUMMARY:10\,000ポイント争奪パウパー杯
+LOCATION:吉祥寺
+URL:https://www.hareruyamtg.com/ja/events/693509/detail
+DESCRIPTION:フォーマット: pauper
+END:VEVENT
+BEGIN:VEVENT
+UID:hareruya-694621@hareruyamtg.com
+DTSTART;TZID=Asia/Tokyo:20270223T140000
+DTEND;TZID=Asia/Tokyo:20270223T160000
+SUMMARY:関帝前哨戦パウパー
+LOCATION:TC大阪
+URL:https://www.hareruyamtg.com/ja/events/694621/detail
 DESCRIPTION:フォーマット: pauper
 END:VEVENT
 END:VCALENDAR
