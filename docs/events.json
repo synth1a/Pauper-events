@@ -1,28 +1,10 @@
 {
-  "fetched_at": "2026-12-28 19:40",
+  "fetched_at": "2026-12-29 19:16",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
-  "total": 26,
+  "total": 25,
   "events": [
-    {
-      "id": "663766",
-      "title": "10,000ポイント争奪パウパー[決勝SEあり]",
-      "date": "2026-12-28",
-      "time": "13:00",
-      "weekday": "月",
-      "formats": [
-        "pauper"
-      ],
-      "tags": [
-        "決勝SEあり"
-      ],
-      "url": "https://www.hareruyamtg.com/ja/events/663766/detail",
-      "shop": "秋葉原",
-      "shop_key": "akihabara",
-      "shop_id": 8,
-      "fee": 1000
-    },
     {
       "id": "659357",
       "title": "年末感謝祭《否定の力》争奪パウパー",
