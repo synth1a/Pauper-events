@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:晴れる屋イベント
 BEGIN:VEVENT
-UID:hareruya-663769@hareruyamtg.com
-DTSTART;TZID=Asia/Tokyo:20261230T130000
-DTEND;TZID=Asia/Tokyo:20261230T150000
-SUMMARY:10\,000ポイント争奪パウパー[決勝SEあり]
-LOCATION:秋葉原
-URL:https://www.hareruyamtg.com/ja/events/663769/detail
-DESCRIPTION:フォーマット: pauper\nタグ: 決勝SEあり
-END:VEVENT
-BEGIN:VEVENT
 UID:hareruya-681322@hareruyamtg.com
 DTSTART;TZID=Asia/Tokyo:20270103T120000
 DTEND;TZID=Asia/Tokyo:20270103T140000
