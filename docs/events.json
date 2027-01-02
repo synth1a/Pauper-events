@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01 19:30",
+  "fetched_at": "2027-01-02 18:46",
   "format_filter": "pauper",
   "days_filter": null,
   "se_only": true,
@@ -143,14 +143,16 @@
     },
     {
       "id": "679271",
-      "title": "争奪パウパー",
+      "title": "《塵は塵に》[DRK] 争奪パウパー",
       "date": "2027-01-10",
       "time": "13:00",
       "weekday": "日",
       "formats": [
         "pauper"
       ],
-      "tags": [],
+      "tags": [
+        "DRK"
+      ],
       "url": "https://www.hareruyamtg.com/ja/events/679271/detail",
       "shop": "郡山",
       "shop_key": "koriyama",
